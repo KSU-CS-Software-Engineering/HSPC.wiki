@@ -4,6 +4,7 @@ The High School Programming Contest Application is a web-based, full-stack solut
 ** **
 ## Table of Contents
 
-1. **Getting Started**
-
+1. **Getting Started**  
+   a. Setting up the development environment.  
+   b. Cloning the 
 2. 
