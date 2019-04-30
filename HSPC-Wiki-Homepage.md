@@ -17,7 +17,13 @@ Key: "**\***" = (optional, but recommended)
 2. **Getting Started**  
    a. **\*** Setting up a VM with a Linux OS.  
    b. Installing Git.  
-   c. Installing NodeJS & NPM.  
+   c. Installing NodeJS & NPM.   
    d. Cloning the Repository.  
-   e. **\*** Installing VS Code.  
+   e. **\*** Installing [DBeaver](https://dbeaver.io/)  
+   f. Starting the Server & Database.   
+   i. **\*** Installing VS Code.  
+3. **Common Issues and Fixes**  
+   a. ELIFECYCLE upon NPM Start.  
+   b. No Database Connection found. 
+ 
     
