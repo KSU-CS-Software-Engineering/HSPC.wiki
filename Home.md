@@ -10,7 +10,7 @@ Key: "**\***" = (optional, but recommended)
 1. **Getting Started**  
    a. [Setting up Linux OS on Virtual Machine](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Setting-up-a-VM-&-Linux-OS).  
    b. [Installing Git](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-Git).   
-   c. Installing NodeJS & NPM.   
+   c. [Installing NodeJS & NPM](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-NodeJS-&-NPM).   
    d. Cloning the Repository.  
    e. **\*** Installing [DBeaver](https://dbeaver.io/)  
    f. Starting the Server & Database.   
