@@ -1,5 +1,3 @@
-## HSPC Wiki Homepage
-
 **Authors: Daniel J. Bell, Kyle C. Fairfax, Joseph E. Webster**  
 **Date: August 2018 - May 2019**  
 
