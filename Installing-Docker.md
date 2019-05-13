@@ -5,4 +5,6 @@ Run the following commands to install Docker:
 
 `sudo apt update`  
 `sudo apt install curl`  
-`sudo curl -sSL https://get.docker.com/ | sh`
+`sudo curl -sSL https://get.docker.com/ | sh`  
+
+For more information about Docker, please refer to the [official documentation](https://docs.docker.com/).
