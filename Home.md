@@ -19,7 +19,7 @@ Key: "**\***" = (optional, but recommended)
    j. [Setting up the database](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Setting-Up-The-Database).  
    i. **\*** [Install VS Code](https://code.visualstudio.com/download).  
 2. **Common Issues and Fixes**  
-   a. ELIFECYCLE upon NPM Start.  
+   a. [ELIFECYCLE upon NPM Start](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/ELIFECYCLE-upon-NPM-Start).  
    b. No Database Connection found. 
  
     
