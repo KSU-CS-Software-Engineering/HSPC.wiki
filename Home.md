@@ -13,10 +13,11 @@ Key: "**\***" = (optional, but recommended)
    c. [Installing NodeJS & NPM](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-NodeJS-&-NPM).   
    d. Cloning the Repository.  
    e. [Installing Docker](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-Docker).  
-   f. [Installing MSSQL Container]().  
-   g. Starting the Server & Database.   
-   h. **\*** Installing [DBeaver](https://dbeaver.io/)  
-   i. **\*** Installing VS Code.  
+   f. [Installing MSSQL Container](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-MSSQL-Container).   
+   g. [Installing DBeaver(https://computingforgeeks.com/install-dbeaver-on-ubuntu-18-04-ubuntu-16-04-debian-9/).  
+   h. [Connecting to MSSQL](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Connecting-to-MSSQL).  
+   j. [Setting up the database](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Setting-Up-The-Database).  
+   i. **\*** [Install VS Code](https://code.visualstudio.com/download).  
 2. **Common Issues and Fixes**  
    a. ELIFECYCLE upon NPM Start.  
    b. No Database Connection found. 
