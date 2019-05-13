@@ -9,23 +9,15 @@ The High School Programming Contest Application is a web-based, full-stack solut
 
 ## Table of Contents  
 Key: "**\***" = (optional, but recommended)  
-1. **Necessary Understandings**  
-   a. A brief introduction to JavaScript & HTML/CSS.  
-   b. A brief introduction to ReactJS.  
-   c. A brief introduction to SQL Concepts.  
-   d. Understanding Docker & Containers.  
-   e. Understanding the Node Packet Manager (NPM).  
-   f. A brief introduction to Git.  
-   g. **\*** Common Linux Commands.  
-2. **Getting Started**  
-   a. **\*** Setting up a VM with a Linux OS.  
+1. **Getting Started**  
+   a. Setting up a VM with a Linux OS.  
    b. Installing Git.  
    c. Installing NodeJS & NPM.   
    d. Cloning the Repository.  
    e. **\*** Installing [DBeaver](https://dbeaver.io/)  
    f. Starting the Server & Database.   
    i. **\*** Installing VS Code.  
-3. **Common Issues and Fixes**  
+2. **Common Issues and Fixes**  
    a. ELIFECYCLE upon NPM Start.  
    b. No Database Connection found. 
  
