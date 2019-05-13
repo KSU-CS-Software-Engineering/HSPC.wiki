@@ -10,7 +10,7 @@ The High School Programming Contest Application is a web-based, full-stack solut
 ## Table of Contents  
 Key: "**\***" = (optional, but recommended)  
 1. **Getting Started**  
-   a. Setting up a VM with a Linux OS.  
+   a. [Setting up Linux OS on Virtual Machine](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Setting-up-a-VM-&-Linux-OS).  
    b. Installing Git.  
    c. Installing NodeJS & NPM.   
    d. Cloning the Repository.  
