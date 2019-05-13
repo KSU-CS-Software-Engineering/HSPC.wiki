@@ -12,8 +12,9 @@ Key: "**\***" = (optional, but recommended)
    b. [Installing Git](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-Git).   
    c. [Installing NodeJS & NPM](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-NodeJS-&-NPM).   
    d. Cloning the Repository.  
-   e. **\*** Installing [DBeaver](https://dbeaver.io/)  
-   f. Starting the Server & Database.   
+   e. Installing Docker.
+   f. **\*** Installing [DBeaver](https://dbeaver.io/)  
+   g. Starting the Server & Database.   
    i. **\*** Installing VS Code.  
 2. **Common Issues and Fixes**  
    a. ELIFECYCLE upon NPM Start.  
