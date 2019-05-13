@@ -14,7 +14,7 @@ Key: "**\***" = (optional, but recommended)
    d. Cloning the Repository.  
    e. [Installing Docker](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-Docker).  
    f. [Installing MSSQL Container](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Installing-MSSQL-Container).   
-   g. [Installing DBeaver(https://computingforgeeks.com/install-dbeaver-on-ubuntu-18-04-ubuntu-16-04-debian-9/).  
+   g. [Installing DBeaver](https://computingforgeeks.com/install-dbeaver-on-ubuntu-18-04-ubuntu-16-04-debian-9/).  
    h. [Connecting to MSSQL](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Connecting-to-MSSQL).  
    j. [Setting up the database](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Setting-Up-The-Database).  
    i. **\*** [Install VS Code](https://code.visualstudio.com/download).  
