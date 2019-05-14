@@ -23,7 +23,7 @@ Key: "**\***" = (optional, but recommended)
    b. [Blank Scorecard at Upload](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Blank-Scorecard-at-Upload).  
    c. [Empty Event Creation](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Empty-Event-Creation).  
    d. [Past Event Creation](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Past-Event-Creation).  
-   e. Conflicting Events.  
+   e. [Conflicting Events](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Conflicting-Events).  
    f. [Blank Team Creation](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Empty-Team-Creation).  
 3. **Common Issues and Fixes**  
    a. [ELIFECYCLE upon NPM Start](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/ELIFECYCLE-upon-NPM-Start).  
