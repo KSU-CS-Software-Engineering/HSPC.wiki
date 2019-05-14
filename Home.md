@@ -27,7 +27,7 @@ Key: "**\***" = (optional, but recommended)
    f. [Blank Team Creation](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Empty-Team-Creation).  
 3. **Common Issues and Fixes**  
    a. [ELIFECYCLE upon NPM Start](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/ELIFECYCLE-upon-NPM-Start).  
-4. **Back-Log**
+4. **Back-Log**  
    a. [Back-Log](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Work-Items).  
  
     
