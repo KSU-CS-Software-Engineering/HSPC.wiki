@@ -1,4 +1,4 @@
-We were notified from one of the Software Testing Teams that a bug was found when creating Events. An event may be created at a past date.
+We were notified from one of the Software Testing Teams that a bug was found when creating Events. An event may be created with no form values.
 
 Steps to reproduce:  
 1. Login as an Admin.  
