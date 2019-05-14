@@ -20,7 +20,7 @@ Key: "**\***" = (optional, but recommended)
    i. **\*** [Install VS Code](https://code.visualstudio.com/download).  
 2. **Known Bugs**  
    a. [SQL Injection vulnerability upon account registration](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/SQL-Injection-Vulnerability).  
-   b. Scorecard Upload.  
+   b. [Blank Scorecard at Upload](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Blank-Scorecard-at-Upload).  
    c. Empty Event Creation.  
    d. Past Event Creation.  
    e. Conflicting Events.  
