@@ -24,7 +24,7 @@ Key: "**\***" = (optional, but recommended)
    c. Empty Event Creation.  
    d. Past Event Creation.  
    e. Conflicting Events.  
-   f. Blank Team Creation.  
+   f. [Blank Team Creation](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Empty-Team-Creation).  
 3. **Common Issues and Fixes**  
    a. [ELIFECYCLE upon NPM Start](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/ELIFECYCLE-upon-NPM-Start).  
  
