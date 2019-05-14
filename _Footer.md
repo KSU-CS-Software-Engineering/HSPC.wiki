@@ -4,3 +4,4 @@
 [Creating a Sudo User](https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/)  
 [Installing DBeaver](https://computingforgeeks.com/install-dbeaver-on-ubuntu-18-04-ubuntu-16-04-debian-9/)  
 [Docker Documentation](https://docs.docker.com/)  
+[Software Testing | Bug References](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Software-Testing-%7C-Bugs-Reference)  
