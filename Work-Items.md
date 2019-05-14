@@ -7,8 +7,8 @@
 * Add analytics and for events
 * Finish Mass Email
 * Add wait list view
-* Create function to generate table placements for teams
-* Add function to sign teams in on event day
+* Add feature to generate table placements for teams
+* Add feature to sign teams in on event day
 
 ## Competitions tab
 * Rename to "Events"
@@ -18,14 +18,15 @@
 * opening PDFs in the Events page should open in a new tab rather than in page
 
 ## Advisor Portal
-* Add function to sign teams in on event day
+* Add feature to sign teams in on event day
 
 ## Student Portal
 * Add a team viewer similar to Advisor Portal
 
 ## Volunteer Portal
-* Add function to sign teams in on event day
+* Add feature to sign teams in on event day
 
 ## Misc.
 * Auto-approve team sign-ups from advisors
 * Add wait list for when event reaches capacity
+* (Optional) Require Sign-in to view score cards
