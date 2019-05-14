@@ -18,7 +18,14 @@ Key: "**\***" = (optional, but recommended)
    h. [Connecting to MSSQL](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Connecting-to-MSSQL).  
    j. [Setting up the database](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/Setting-Up-The-Database).  
    i. **\*** [Install VS Code](https://code.visualstudio.com/download).  
-2. **Common Issues and Fixes**  
+2. **Known Bugs**  
+   a. [SQL Injection vulnerability upon account registration](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/SQL-Injection-Vulnerability).  
+   b. Scorecard Upload.  
+   c. Empty Event Creation.  
+   d. Past Event Creation.  
+   e. Conflicting Events.  
+   f. Blank Team Creation.  
+3. **Common Issues and Fixes**  
    a. [ELIFECYCLE upon NPM Start](https://github.com/KSU-CS-Software-Engineering/HSPC/wiki/ELIFECYCLE-upon-NPM-Start).  
  
     
